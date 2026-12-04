@@ -1,5 +1,7 @@
 ## 학습 내용
 
+## [peer review](https://app.sli.do/event/tYafE8Je3PiLBNb2G3c2sU)
+
 ### 1. Data Preprocessing with Pandas
 - [Getting started](https://pandas.pydata.org/docs/getting_started/index.html)
 - [Kaggle](https://www.kaggle.com/learn/pandas) : 중간 시험 + Bonus 조건(70점)
